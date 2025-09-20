@@ -1,7 +1,16 @@
+// next.config.ts
 import type { NextConfig } from "next";
+import { NextResponse } from "next/server";
+
+;
+
+
+
 
 const nextConfig: NextConfig = {
-  /* config options here */
+  experimental: {
+    optimizeCss: false, // ✅ disables LightningCSS
+  },
 };
 
 export default nextConfig;
